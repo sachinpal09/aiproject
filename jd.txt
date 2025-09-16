@@ -1,0 +1,33 @@
+Position: Software Development Engineer / Machine Learning Engineer
+
+Key Responsibilities:
+
+Design, develop, and implement software solutions using Java, C, C++, Python, or JavaScript for smart home devices or other IoT applications.
+
+Collaborate with cross-functional teams to integrate devices using frameworks like AllJoyn and hardware such as Intel Galileo boards.
+
+Develop and optimize machine learning models, such as SVM classifiers, for tasks like spam detection, ensuring high accuracy (e.g., 98% as demonstrated in past projects).
+
+Work with Node.js, Express.js, and MongoDB to build scalable backend systems for web or IoT applications.
+
+Contribute to research and development projects, including smart home technologies, under the guidance of senior engineers or academic supervisors.
+
+Document and present technical findings, including thesis work or project outcomes, to stakeholders.
+
+Qualifications:
+
+Pursuing or holding a B.Tech in Computer Science with a strong academic record (GPA: 9.32/10).
+
+Proficiency in programming languages (Java, C, C++, Python) and familiarity with JavaScript and machine learning tools (scikit-learn).
+
+Hands-on experience with IoT frameworks (AllJoyn), backend development (Node.js, Express.js, MongoDB), and LaTeX for documentation.
+
+Demonstrated ability to deliver projects like spam detection systems and smart home device integration.
+
+Preferred Attributes:
+
+Strong problem-solving skills and ability to work in collaborative environments.
+
+Interest in IoT, machine learning, and full-stack development.
+
+Excellent communication skills for technical and non-technical audiences.
